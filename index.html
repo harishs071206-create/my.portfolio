@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030612">
+  <meta name="description" content="Harish S. — B.Tech Artificial Intelligence & Data Science portfolio showcasing projects in AI/ML, data analytics, and web development.">
+  <title>Harish S. | AI &amp; Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-theme="cosmic">
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Multi-Layer Cosmic & 3D Graphics Engine -->
+  <canvas id="nebula-canvas" aria-hidden="true"></canvas>
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <canvas id="planet-canvas" aria-hidden="true"></canvas>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+
+  <header>
+    <nav class="container navbar" aria-label="Primary navigation">
+      <a class="logo" href="#home" aria-label="Harish S. Home">
+        <span class="brand-wordmark">HARISH<span class="brand-dot">.</span>S</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Get in Touch</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-pill" id="themeBtn" type="button" aria-label="Change color theme">
+          <span class="theme-swatch" aria-hidden="true"></span>
+          <span class="theme-label" id="themeLabel">Cosmic</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" id="home">
+      <div class="hero-stage reveal">
+        <!-- Profile portrait -->
+        <div class="profile-stage" aria-label="Profile portrait of Harish S.">
+          <div class="stage-halo" aria-hidden="true"></div>
+          <canvas id="hero-sphere-canvas" aria-hidden="true"></canvas>
+
+          <div class="profile-card" id="profileCard">
+            <div class="avatar-frame" id="avatarFrame">
+              <div class="avatar-holo-bg" aria-hidden="true"></div>
+              <img id="portraitImg" src="./harish-profile.jpg" alt="Portrait of Harish S.">
+            </div>
+          </div>
+        </div>
+
+        <!-- Glowing Neon Hero Headline & Typing Role -->
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech AI &amp; Data Science Student</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-hi">Hi, I'm</span>
+            <span class="hero-name gradient-glow">Harish S.</span>
+          </h1>
+
+          <div class="role-rotator" aria-live="polite">
+            <span class="role-typed" id="roleDynamic">AI &amp; Machine Learning</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <div class="study-tile">
+            <span class="study-tile-label">Currently studying</span>
+            <strong class="study-tile-text">AI &amp; Data Science</strong>
+          </div>
+
+          <p class="hero-copy">
+            Third-year B.Tech Artificial Intelligence &amp; Data Science student building practical ML workflows, data analytics dashboards, and modern web applications.
+          </p>
+
+          <div class="actions">
+            <a class="btn primary magnetic" href="#projects">
+              <span>Explore Projects</span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </a>
+            <a class="btn glass magnetic" href="Harish_Resume_With_LinkedIn_GitHub.pdf" target="_blank" rel="noopener noreferrer">
+              <span>View &amp; Download Resume</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </a>
+            <a class="btn glass magnetic" href="#contact">
+              <span>Get In Touch</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-footer-strip">
+            <div class="hero-socials">
+              <a class="icon-circle magnetic" href="https://github.com/harishs071206-create" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+              </a>
+              <a class="icon-circle magnetic" href="https://www.linkedin.com/in/harish-s-523b77359" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile: harish-s-523b77359" title="LinkedIn: harish-s-523b77359">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.55c0-1.32-.03-3.02-1.84-3.02-1.84 0-2.12 1.44-2.12 2.92V21h-4V9Z"/></svg>
+              </a>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric-chip">
+                <strong>B.Tech AI &amp; DS</strong>
+                <span>3rd Year Undergraduate</span>
+              </div>
+              <div class="metric-chip">
+                <strong>Python · Web · BI</strong>
+                <span>Full-Stack &amp; Data</span>
+              </div>
+              <div class="metric-chip">
+                <strong>Erode, TN</strong>
+                <span>Shree Venkateshwara Hi-Tech Engineering College, Gobi, Erode, Tamil Nadu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="kicker">01 / About</div>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <p class="section-subtitle">Turning data, algorithms, and clean interfaces into practical technology solutions.</p>
+        </div>
+
+        <div class="about-bento">
+          <article class="panel about-story">
+            <div class="about-intro-banner">
+              <span class="kicker mono">AI &amp; DATA SCIENCE UNDERGRADUATE</span>
+              <h3>I am Harish S.</h3>
+              <p>
+                I am a third-year B.Tech Artificial Intelligence and Data Science student at Shree Venkateshwara Hi-Tech Engineering College in Erode, Tamil Nadu. I build practical projects across Python programming, data analysis, and web development, including an Intelligent OT Scheduling concept, a Billing System, and web applications. Through Data Science internship training and coursework in Java, SQL, and Power BI, I continue to strengthen my technical foundation. I value clear communication, teamwork, and thoughtful problem-solving.
+              </p>
+            </div>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <strong>Hackathons &amp; Seminars</strong>
+                <span>Collaborative prototyping, pitching ideas, and learning emerging AI workflows.</span>
+              </div>
+              <div class="highlight-box">
+                <strong>Internships &amp; Workshops</strong>
+                <span>Practical exposure to structured programming, analytics, and team delivery.</span>
+              </div>
+              <div class="highlight-box">
+                <strong>Continuous Building</strong>
+                <span>Bridging Python &amp; data modeling with clean, responsive web interfaces.</span>
+              </div>
+            </div>
+
+            <div class="location-bar">
+              <div class="location-pill">
+                <span class="location-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>Erode, Tamil Nadu, India</span>
+              </div>
+              <span class="college-tag mono">Shree Venkateshwara Hi-Tech Engineering College, Gobi, Erode, Tamil Nadu</span>
+            </div>
+          </article>
+
+          <div class="about-side">
+            <article class="panel facts-grid">
+              <div class="fact-cell">
+                <strong>EDUCATION</strong>
+                <span>B.Tech AI &amp; DS</span>
+              </div>
+              <div class="fact-cell">
+                <strong>ACADEMIC YEAR</strong>
+                <span>Third Year</span>
+              </div>
+              <div class="fact-cell">
+                <strong>CORE FOCUS</strong>
+                <span>AI, ML &amp; Web</span>
+              </div>
+              <div class="fact-cell">
+                <strong>LOCATION</strong>
+                <span>Erode, TN</span>
+              </div>
+            </article>
+            <article class="panel profile-stat-card" aria-label="Current CGPA: 7.5">
+              <strong>7.5</strong>
+              <span>Current CGPA</span>
+            </article>
+
+            <article class="panel radar-card" id="aboutModelCard">
+              <div class="radar-header">
+                <h3 id="aboutModelTitle">My Skills in Orbit</h3>
+                <button class="mode-toggle mono" id="aboutModelBtn" type="button" aria-label="Switch between the 3D skills galaxy and capability radar">
+                  <span class="mode-dot" aria-hidden="true"></span>
+                  <span id="aboutModelLabel">Skill Radar</span>
+                </button>
+              </div>
+
+              <canvas id="ai-core-canvas" width="420" height="330" aria-label="Interactive 3D galaxy with orbiting skills including Python, AI, communication, and problem solving"></canvas>
+
+              <svg class="radar-svg is-hidden" id="capabilityRadarSvg" viewBox="0 0 260 230" role="img" aria-label="Skill capability radar chart covering programming, web development, data and AI, communication, problem solving, and teamwork">
+                <defs>
+                  <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="var(--accent-1)" stop-opacity="0.48"/>
+                    <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.32"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="rgba(255,255,255,0.12)" fill="none" stroke-width="1">
+                  <polygon points="130,35 199,75 199,155 130,195 61,155 61,75"/>
+                  <polygon points="130,55 182,85 182,145 130,175 78,145 78,85"/>
+                  <polygon points="130,75 165,95 165,135 130,155 95,135 95,95"/>
+                  <line x1="130" y1="35" x2="130" y2="195"/>
+                  <line x1="61" y1="75" x2="199" y2="155"/>
+                  <line x1="199" y1="75" x2="61" y2="155"/>
+                </g>
+                <polygon points="130,49 186,83 181,144 130,173 75,147 74,83" fill="url(#radarFill)" stroke="var(--accent-1)" stroke-width="2"/>
+                <g fill="var(--accent-3)">
+                  <circle cx="130" cy="49" r="3.5"/>
+                  <circle cx="186" cy="83" r="3.5"/>
+                  <circle cx="181" cy="144" r="3.5"/>
+                  <circle cx="130" cy="173" r="3.5"/>
+                  <circle cx="75" cy="147" r="3.5"/>
+                  <circle cx="74" cy="83" r="3.5"/>
+                </g>
+                <g fill="var(--muted)" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">
+                  <text x="130" y="22" text-anchor="middle">PROGRAMMING</text>
+                  <text x="208" y="75" text-anchor="start">WEB DEV</text>
+                  <text x="208" y="160" text-anchor="start">DATA &amp; AI</text>
+                  <text x="130" y="214" text-anchor="middle">PROBLEM SOLVING</text>
+                  <text x="52" y="160" text-anchor="end">TEAMWORK</text>
+                  <text x="52" y="75" text-anchor="end">COMMUNICATION</text>
+                </g>
+              </svg>
+              <div class="core-hint mono">Drag to rotate · skills in orbit</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="kicker">02 / Technical Arsenal</div>
+            <h2 class="section-title">Skills</h2>
+          </div>
+          <p class="section-subtitle">Core languages, analytics tools, and engineering habits I practice and apply across builds.</p>
+        </div>
+
+        <div class="filter-bar" id="skillFilters" role="group" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Capabilities</button>
+          <button class="filter-btn" type="button" data-filter="dev">Programming &amp; Web</button>
+          <button class="filter-btn" type="button" data-filter="data">Data &amp; AI</button>
+          <button class="filter-btn" type="button" data-filter="core">Soft Skills &amp; Growth</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="panel skill-card" data-category="dev">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span class="skill-index mono">01</span>
+            </div>
+            <h3>Programming</h3>
+            <p>Writing structured logic, object-oriented modules, and relational database queries.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">SQL</span>
+            </div>
+            <div class="skill-meter" aria-hidden="true"><span style="--meter: 82%"></span></div>
+          </article>
+
+          <article class="panel skill-card" data-category="dev">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 18v3"/></svg>
+              </span>
+              <span class="skill-index mono">02</span>
+            </div>
+            <h3>Web Development</h3>
+            <p>Crafting semantic layouts, responsive CSS grids, and interactive client-side interfaces.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript</span>
+            </div>
+            <div class="skill-meter" aria-hidden="true"><span style="--meter: 78%"></span></div>
+          </article>
+
+          <article class="panel skill-card" data-category="data">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+              </span>
+              <span class="skill-index mono">03</span>
+            </div>
+            <h3>Data Tools</h3>
+            <p>Transforming tabular datasets into clear KPI visuals, dashboards, and summaries.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Power BI</span>
+              <span class="skill-pill">Excel</span>
+            </div>
+            <div class="skill-meter" aria-hidden="true"><span style="--meter: 76%"></span></div>
+          </article>
+
+          <article class="panel skill-card" data-category="data">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M10.8 7.2 6.2 16.8"/><path d="M13.2 7.2 17.8 16.8"/><path d="M7.5 19h9"/></svg>
+              </span>
+              <span class="skill-index mono">04</span>
+            </div>
+            <h3>AI &amp; Data Science</h3>
+            <p>Exploring predictive modeling, pattern discovery, and foundational ML workflows.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Machine Learning Basics</span>
+              <span class="skill-pill">Data Analysis</span>
+            </div>
+            <div class="skill-meter" aria-hidden="true"><span style="--meter: 74%"></span></div>
+          </article>
+
+          <article class="panel skill-card" data-category="core">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <span class="skill-index mono">05</span>
+            </div>
+            <h3>Soft Skills</h3>
+            <p>Collaborating effectively in hackathons, workshops, and team engineering exercises.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Teamwork</span>
+              <span class="skill-pill">Communication</span>
+              <span class="skill-pill">Problem Solving</span>
+            </div>
+            <div class="skill-meter" aria-hidden="true"><span style="--meter: 85%"></span></div>
+          </article>
+
+          <article class="panel skill-card" data-category="core data dev">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3"/><path d="M18.36 5.64 16.24 7.76"/><path d="M21 12h-3"/><path d="M18.36 18.36 16.24 16.24"/><path d="M12 21v-3"/><path d="M5.64 18.36 7.76 16.24"/><path d="M3 12h3"/><path d="M5.64 5.64 7.76 7.76"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <span class="skill-index mono">06</span>
+            </div>
+            <h3>Currently Learning</h3>
+            <p>Expanding practical AI applications integrated with clean, deployable web systems.</p>
+            <div class="skill-pills">
+              <span class="skill-pill">Applied AI Builds</span>
+              <span class="skill-pill">Full-Stack Practice</span>
+            </div>
+            <div class="skill-meter" aria-hidden="true"><span style="--meter: 80%"></span></div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="kicker">03 / Selected Work</div>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <p class="section-subtitle">Click any project card to inspect its live telemetry simulation, architecture, and tech focus.</p>
+        </div>
+
+        <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter projects by domain">
+          <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
+          <button class="filter-btn" type="button" data-filter="ai">AI &amp; Data</button>
+          <button class="filter-btn" type="button" data-filter="web">Web &amp; Systems</button>
+        </div>
+
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <article class="panel project-card featured" data-project="ot" data-category="ai web" tabindex="0" role="button" aria-label="Inspect Intelligent OT Scheduling project details">
+            <div class="project-visual">
+              <div class="project-visual-top">
+                <span class="project-badge mono">FEATURED CONCEPT</span>
+                <span class="project-code mono">PROJECT_01</span>
+              </div>
+              <canvas class="project-canvas" data-viz="ot" aria-hidden="true"></canvas>
+            </div>
+            <div class="project-body">
+              <h3>Intelligent OT Scheduling</h3>
+              <p>A scheduling project concept to organize operating-room time, staff availability, equipment needs, and emergency priority.</p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Scheduling</span>
+                  <span class="tag">Web App</span>
+                </div>
+                <span class="inspect-link">
+                  Inspect
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="panel project-card" data-project="billing" data-category="web" tabindex="0" role="button" aria-label="Inspect Billing System project details">
+            <div class="project-visual">
+              <div class="project-visual-top">
+                <span class="project-badge mono">SYSTEM BUILD</span>
+                <span class="project-code mono">PROJECT_02</span>
+              </div>
+              <canvas class="project-canvas" data-viz="billing" aria-hidden="true"></canvas>
+            </div>
+            <div class="project-body">
+              <h3>Billing System</h3>
+              <p>Manage product details, calculate itemized bills accurately, and display structured totals clearly.</p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag">Programming</span>
+                  <span class="tag">Database Basics</span>
+                </div>
+                <span class="inspect-link">
+                  Inspect
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="panel project-card" data-project="webapp" data-category="web" tabindex="0" role="button" aria-label="Inspect Web-Based Application project details">
+            <div class="project-visual">
+              <div class="project-visual-top">
+                <span class="project-badge mono">FRONT-END UI</span>
+                <span class="project-code mono">PROJECT_03</span>
+              </div>
+              <canvas class="project-canvas" data-viz="webapp" aria-hidden="true"></canvas>
+            </div>
+            <div class="project-body">
+              <h3>Web-Based Application</h3>
+              <p>An interactive web application created to practice semantic page structure, responsive styling, and DOM logic.</p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <span class="inspect-link">
+                  Inspect
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="panel project-card" data-project="aidata" data-category="ai" tabindex="0" role="button" aria-label="Inspect AI and Data Projects details">
+            <div class="project-visual">
+              <div class="project-visual-top">
+                <span class="project-badge mono">ML &amp; ANALYTICS</span>
+                <span class="project-code mono">PROJECT_04</span>
+              </div>
+              <canvas class="project-canvas" data-viz="aidata" aria-hidden="true"></canvas>
+            </div>
+            <div class="project-body">
+              <h3>AI &amp; Data Projects</h3>
+              <p>Exploring practical machine learning fundamentals, exploratory data analysis, and visual reporting.</p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag">AI</span>
+                  <span class="tag">Data Science</span>
+                </div>
+                <span class="inspect-link">
+                  Inspect
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+      <div class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="kicker">04 / Professional Development</div>
+            <h2 class="section-title">Certificates &amp; Training</h2>
+          </div>
+          <p class="section-subtitle">Hands-on training, online learning, and technical events that support my growth in Data Science and software development.</p>
+        </div>
+
+        <div class="certificate-grid">
+          <article class="panel certificate-card">
+            <div class="certificate-card-top">
+              <span class="certificate-icon" aria-hidden="true">DS</span>
+              <span class="certificate-badge">Internship</span>
+            </div>
+            <h4>Data Science Internship Training</h4>
+            <p>I completed Data Science internship training and gained practical knowledge of core concepts.</p>
+            <div class="certificate-footer">Training Trains <span>June 17–30, 2026</span></div>
+          </article>
+
+          <article class="panel certificate-card">
+            <div class="certificate-card-top">
+              <span class="certificate-icon" aria-hidden="true">J</span>
+              <span class="certificate-badge">Basics</span>
+            </div>
+            <h4>Java Basics</h4>
+            <p>I completed an online course covering Java fundamentals, including object-oriented programming concepts.</p>
+            <div class="certificate-footer">Simplilearn SkillUp <span>December 17, 2025</span></div>
+          </article>
+
+          <article class="panel certificate-card">
+            <div class="certificate-card-top">
+              <span class="certificate-icon" aria-hidden="true">SQL</span>
+              <span class="certificate-badge">Databases</span>
+            </div>
+            <h4>Introduction to SQL</h4>
+            <p>I completed an introductory course in SQL and relational database fundamentals.</p>
+            <div class="certificate-footer">Simplilearn SkillUp <span>December 13, 2025</span></div>
+          </article>
+
+          <article class="panel certificate-card">
+            <div class="certificate-card-top">
+              <span class="certificate-icon" aria-hidden="true">BI</span>
+              <span class="certificate-badge">Analytics</span>
+            </div>
+            <h4>Introduction to Power BI</h4>
+            <p>I completed an introductory course in Power BI for business intelligence and data visualization.</p>
+            <div class="certificate-footer">Simplilearn SkillUp <span>November 22, 2025</span></div>
+          </article>
+
+          <article class="panel certificate-card">
+            <div class="certificate-card-top">
+              <span class="certificate-icon" aria-hidden="true">DS</span>
+              <span class="certificate-badge">Internship</span>
+            </div>
+            <h4>Data Science Internship</h4>
+            <p>I explored foundational Data Science concepts through a hands-on internship.</p>
+            <div class="certificate-footer">Brainery Spot Technology <span>December 16–30, 2025</span></div>
+          </article>
+
+          <article class="panel certificate-card">
+            <div class="certificate-card-top">
+              <span class="certificate-icon" aria-hidden="true">T</span>
+              <span class="certificate-badge">Symposium</span>
+            </div>
+            <h4>TechMagnetz 2025</h4>
+            <p>I participated in a national-level technical symposium featuring Idea Sprint, Innovative Expo, Bug Bounty, Logic Lockdown, and Web Wars.</p>
+            <div class="certificate-footer">Hindusthan Institute of Technology <span>April 4, 2025</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container reveal">
+        <div class="contact-heading">
+          <div class="kicker">05 / Professional Inquiries</div>
+          <h2 class="section-title">Professional <span class="gradient-glow">Inquiries</span></h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>For internship opportunities, project collaborations, or professional inquiries related to AI, Data Science, and software development, please use the contact details below or send me a message.</p>
+
+            <div class="contact-cards">
+              <a class="social-card" href="mailto:harishs071206@gmail.com">
+                <span class="social-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span class="social-copy">
+                  <small>Email</small>
+                  <strong>harishs071206@gmail.com</strong>
+                </span>
+                <span class="social-actions">
+                  <button class="copy-btn" type="button" data-copy="harishs071206@gmail.com">Copy</button>
+                </span>
+              </a>
+
+              <a class="social-card" href="tel:+919629627712">
+                <span class="social-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                </span>
+                <span class="social-copy">
+                  <small>Phone</small>
+                  <strong>+91 96296 27712</strong>
+                </span>
+                <span class="social-actions">
+                  <button class="copy-btn" type="button" data-copy="+91 96296 27712">Copy</button>
+                </span>
+              </a>
+
+              <a class="social-card" href="https://github.com/harishs071206-create" target="_blank" rel="noopener noreferrer">
+                <span class="social-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+                </span>
+                <span class="social-copy">
+                  <small>GitHub</small>
+                  <strong>harishs071206-create</strong>
+                </span>
+                <span class="social-actions" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </span>
+              </a>
+
+              <a class="social-card" href="https://www.linkedin.com/in/harish-s-523b77359" target="_blank" rel="noopener noreferrer">
+                <span class="social-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.55c0-1.32-.03-3.02-1.84-3.02-1.84 0-2.12 1.44-2.12 2.92V21h-4V9Z"/></svg>
+                </span>
+                <span class="social-copy">
+                  <small>LinkedIn ID</small>
+                  <strong>harish-s-523b77359</strong>
+                </span>
+                <span class="social-actions" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <form class="panel enquiry-form" id="enquiryForm" action="https://formsubmit.co/harishs071206@gmail.com" method="POST">
+            <h3>Send a Professional Inquiry</h3>
+            <input type="hidden" name="_subject" value="New professional inquiry from your portfolio">
+            <input type="hidden" name="_template" value="table">
+            <label class="form-field" for="enquiryName">Your name
+              <input id="enquiryName" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            </label>
+            <label class="form-field" for="enquiryEmail">Your email
+              <input id="enquiryEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+            <label class="form-field" for="enquiryMessage">Message
+              <textarea id="enquiryMessage" name="message" placeholder="Share a brief outline of your inquiry..." required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn primary magnetic" type="submit">
+                <span>Send by Email</span>
+                <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button class="btn glass magnetic whatsapp-submit" id="whatsappMessageBtn" type="button">
+                <span>Send via WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Harish S. · B.Tech AI &amp; Data Science</span>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Action Button (Cosmic FAB) -->
+  <a class="cosmic-fab" href="#contact" aria-label="Quick contact Harish S." title="Quick Message">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+  </a>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div>
+          <div class="kicker mono" id="modalCode">PROJECT</div>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">✕</button>
+      </div>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-grid">
+        <div class="modal-box">
+          <h4>Architecture &amp; Scope</h4>
+          <ul id="modalArch"></ul>
+        </div>
+        <div class="modal-box">
+          <h4>Technical Components</h4>
+          <ul id="modalStack"></ul>
+        </div>
+      </div>
+      <div class="project-tags" id="modalTags" style="margin-top: 20px;"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
